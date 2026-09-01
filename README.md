@@ -36,7 +36,7 @@
 
 ## 👤 Sobre mim
 
-Olá! Sou o **Gerfersom**, 18 anos, desenvolvedor em constante evolução vindo do interior da **Paraíba, Brasil** 🇧🇷 — provando que não precisa de capital pra codar com qualidade.
+Olá! Sou o **Gerferson**, 18 anos, desenvolvedor em constante evolução vindo do interior da **Paraíba, Brasil** 🇧🇷 — provando que não precisa de capital pra codar com qualidade.
 
 Estou construindo minha jornada no desenvolvimento de software de forma **autodidata**, combinando estudos práticos, projetos reais e muita determinação. Acredito que cada bug resolvido é uma fase vencida — assim como no Mario 🍄
 
@@ -138,7 +138,7 @@ Estou construindo minha jornada no desenvolvimento de software de forma **autodi
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gerfersombelarminodasilva-debug&bg_color=0d0000&color=ffd700&line=c0392b&point=e74c3c&area=true&area_color=7a0000&hide_border=false&border_color=c0392b&radius=8&custom_title=Gr%C3%A1fico+de+Atividade" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gerfersonbelarminodasilva-debug&bg_color=0d0000&color=ffd700&line=c0392b&point=e74c3c&area=true&area_color=7a0000&hide_border=false&border_color=c0392b&radius=8&custom_title=Gr%C3%A1fico+de+Atividade" />
 </div>
 
 ---
@@ -146,7 +146,7 @@ Estou construindo minha jornada no desenvolvimento de software de forma **autodi
 ## 🏆 Troféus do GitHub
 
 <div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=gerfersombelarminodasilva-debug&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7&locale=pt_BR" />
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=gerfersonbelarminodasilva-debug&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=7&locale=pt_BR" />
 </div>
 
 ---
@@ -155,12 +155,12 @@ Estou construindo minha jornada no desenvolvimento de software de forma **autodi
 
 <div align="center">
 
-<a href="https://instagram.com/gerfersomdev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" /></a>&nbsp;
-<a href="https://twitter.com/gerfersomdev" title="Twitter"><img src="https://skillicons.dev/icons?i=twitter" width="48" height="48" /></a>&nbsp;
-<a href="https://linkedin.com/in/gerfersomdev" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" /></a>&nbsp;
-<a href="https://twitch.tv/gerfersomdev" title="Twitch"><img src="https://skillicons.dev/icons?i=twitch" width="48" height="48" /></a>&nbsp;
-<a href="https://youtube.com/@gerfersomdev" title="YouTube"><img src="https://skillicons.dev/icons?i=youtube" width="48" height="48" /></a>&nbsp;
-<a href="https://reddit.com/u/gerfersomdev" title="Reddit"><img src="https://skillicons.dev/icons?i=reddit" width="48" height="48" /></a>
+<a href="https://instagram.com/gerfersondev" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram" width="48" height="48" /></a>&nbsp;
+<a href="https://twitter.com/gerfersondev" title="Twitter"><img src="https://skillicons.dev/icons?i=twitter" width="48" height="48" /></a>&nbsp;
+<a href="https://linkedin.com/in/gerfersondev" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" /></a>&nbsp;
+<a href="https://twitch.tv/gerfersondev" title="Twitch"><img src="https://skillicons.dev/icons?i=twitch" width="48" height="48" /></a>&nbsp;
+<a href="https://youtube.com/@gerfersondev" title="YouTube"><img src="https://skillicons.dev/icons?i=youtube" width="48" height="48" /></a>&nbsp;
+<a href="https://reddit.com/u/gerfersondev" title="Reddit"><img src="https://skillicons.dev/icons?i=reddit" width="48" height="48" /></a>
 
 </div>
 
@@ -178,7 +178,7 @@ Estou construindo minha jornada no desenvolvimento de software de forma **autodi
 -->
 🍄 <i>Debug é igual fase do Mario: você morre várias vezes até descobrir o caminho certo.</i> 🍄
 <br/>
-© Gerfersom — Todos os direitos reservados
+© Gerferson — Todos os direitos reservados
 </sub>
 
 </div>
