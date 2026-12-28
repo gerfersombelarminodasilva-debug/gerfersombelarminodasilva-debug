@@ -25,7 +25,7 @@
 <br/>
 
 <a href="https://github.com/gerfersomdev">
-  <img src="https://img.shields.io/github/followers/gerfersomdev?style=flat-square&logo=github&logoColor=white&label=Seguidores&color=c0392b&labelColor=0d0000" height="32" style="border-radius:50px" />
+  <img src="https://img.shields.io/github/followers/gerfersondev?style=flat-square&logo=github&logoColor=white&label=Seguidores&color=c0392b&labelColor=0d0000" height="32" style="border-radius:50px" />
 </a>
 &nbsp;
 <img src="https://komarev.com/ghpvc/?username=gerfersombelarminodasilva-debug&color=c0392b&style=flat-square&label=Visitas+ao+Perfil" height="32" style="border-radius:50px" />
