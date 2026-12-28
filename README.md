@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0000,25:3d0000,50:7a0000,75:c0392b,100:ffd700&height=200&section=header&text=Gerfersom&fontSize=70&fontColor=ffffff&fontAlignY=45&desc=Software%20Developer&descSize=22&descAlignY=65&descColor=ffd700&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0000,25:3d0000,50:7a0000,75:c0392b,100:ffd700&height=200&section=header&text=Gerferson&fontSize=70&fontColor=ffffff&fontAlignY=45&desc=Software%20Developer&descSize=22&descAlignY=65&descColor=ffd700&animation=fadeIn" />
 
 <!-- PIXEL ART MARIO -->
 <svg width="96" height="96" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" style="image-rendering:pixelated;margin:8px 0;">
@@ -19,7 +19,7 @@
 
 <!-- TYPING -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=It's-a+me%2C+Gerfersom!+%F0%9F%8D%84;Salvando+o+c%C3%B3digo%2C+um+commit+de+cada+vez;Front-end+%7C+Back-end+%7C+Mobile;Vamos+l%C3%A1!+%F0%9F%8E%AE;Game+Over%3F+Nunca.+S%C3%B3+respawnar." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=FFD700&center=true&vCenter=true&width=620&lines=It's-a+me%2C+Gerferson!+%F0%9F%8D%84;Salvando+o+c%C3%B3digo%2C+um+commit+de+cada+vez;Front-end+%7C+Back-end+%7C+Mobile;Vamos+l%C3%A1!+%F0%9F%8E%AE;Game+Over%3F+Nunca.+S%C3%B3+respawnar." alt="Typing SVG" />
 </a>
 
 <br/>
